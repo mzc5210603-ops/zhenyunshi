@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>环轨控制舱 ORBIT CONSOLE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="console-head">
+  <p class="kicker">ORBIT CONSOLE · STATION K-7</p>
+  <h1>环轨控制舱</h1>
+</header>
+
+<main class="orbit-deck">
+  <svg class="dial" viewBox="0 0 400 400" aria-hidden="true">
+    <circle cx="200" cy="200" r="188" class="c-outer"/>
+    <circle cx="200" cy="200" r="150" class="c-mid"/>
+    <circle cx="200" cy="200" r="110" class="c-inner"/>
+    <g id="ticks"></g>
+    <line x1="200" y1="200" x2="200" y2="42" class="needle" id="needle"/>
+    <circle cx="200" cy="200" r="5" class="hub"/>
+    <text x="200" y="238" class="dial-text" text-anchor="middle" id="dialText">STANDBY</text>
+  </svg>
+  <div class="nodes" id="nodes"></div>
+  <div class="core-panel" id="corePanel">
+    <p class="core-tip">点击轨道上的模块接入工具</p>
+  </div>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
